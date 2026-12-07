@@ -25,3 +25,5 @@ uploader.observe(compter_mots, names='value')
 
 print("Sélectionnez votre fichier .txt :")
 display(uploader)
+
+#Modifier par Oumar Haidara
