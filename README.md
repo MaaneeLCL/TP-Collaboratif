@@ -1,2 +1,10 @@
-# TP-Collaboratif
-TP pour la pratique du Fork 
+TP Collaboratif Git/GitHub
+-Membres:
+Maimouna
+Haidara
+Ousmane
+-Objectif:
+Apprendre à utiliser :
+Fork
+Branch
+Pull Request
